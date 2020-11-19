@@ -1,1 +1,2 @@
 [Manual de Usuario](https://github.com/mperezm59/3-Base-Buscaminas-Github/wiki/Manual-de-Usuario)
+* [Manual de Usuario](https://github.com/mperezm59/3-Base-Buscaminas-Github/wiki/Manual-de-Instalacion)
