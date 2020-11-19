@@ -7,7 +7,7 @@
 ***
 ### El juego consiste en ir abriendo casillas pulsando encima de ellas.
 ![](https://github.com/mperezm59/3-Base-Buscaminas-Github/blob/master/imagenes/buscaminasJugando.PNG)
-### Cada numero que nos sale indica cuantas minas hay en las celdas adyacentes, de la siguiente manera
-![](https://github.com/mperezm59/3-Base-Buscaminas-Github/blob/master/imagenes/buscaminasJugando1.PNG) ### las líneas azules indican las celdas adyacentes.
+### Cada numero que nos sale indica cuantas minas hay en las celdas adyacentes, de la siguiente manera, las líneas azules indican las celdas adyacentes.
+![](https://github.com/mperezm59/3-Base-Buscaminas-Github/blob/master/imagenes/buscaminasJugando1.PNG)
 
 
